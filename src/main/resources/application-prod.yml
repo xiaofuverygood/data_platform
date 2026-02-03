@@ -1,0 +1,9 @@
+server:
+  port: 8080
+
+protocol:
+  http: http://
+
+spring:
+  config:
+    import: "classpath:config/tripartite-config.yml"

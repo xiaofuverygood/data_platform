@@ -1,0 +1,21 @@
+# 三方系统接入
+tripartite:
+  # 预警平台
+  forewarning:
+    ip: 23.39.128.15
+    port: 9000
+    url:
+      get-equipment: /Back/Equipment/Search.shtml # 设备信息
+      get-optical: /Back/OpticalCable/SearchPage.shtml # 光缆信息
+      get-site: /Back/BaseStation/SearchPage.shtml # 站点信息
+      get-core: /Back/FiberCoreDetails/GetById.shtml # 获取纤芯信息
+
+  # 光通道平台
+  channel:
+    ip: 194.0.9.13
+    port: 8045
+    url:
+      get-alarm: /public/get-abnormal-point # 查询异常信息
+      get-element: /public/get-ne-info # 查询网元信息
+      get-performance: /public/get-performance-info # 查询性能信息
+      # get-lifetime: /public/get-erase-info # 查询寿命信息

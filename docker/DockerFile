@@ -1,0 +1,8 @@
+FROM openjdk:8
+
+MAINTAINER fusiyi
+
+ADD data_platform-pkg.jar /data_platform-pkg.jar
+
+CMD java -jar /data_platform-pkg.jar
+

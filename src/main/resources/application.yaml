@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: data_platform
+  profiles:
+    active: dev
+  output:
+    ansi:
+      enabled: always
+# 日志框架
+logging:
+  config: classpath:log/logback-spring.xml
